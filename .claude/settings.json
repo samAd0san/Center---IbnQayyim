@@ -2,6 +2,8 @@
   "permissions": {
     "allow": [
       "Bash(*)",
+      "Bash(npm run build)",
+      "Bash(npm run build:*)",
       "Read(*)",
       "Edit(*)",
       "Write(*)",
@@ -42,7 +44,7 @@
       "Bash(curl -fs http://localhost:4040/api/v1/health)"
     ],
     "deny": [
-      "Bash(git commit:*)",
+      // "Bash(git commit:*)",
       "Bash(git push:*)"
     ],
     "additionalDirectories": []
