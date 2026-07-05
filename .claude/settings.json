@@ -39,9 +39,12 @@
       "mcp__nmi-developer-portal",
       "Bash(curl -fs http://localhost:3000/api/health)",
       "Bash(curl -fs http://localhost:8002/api/v1/health)",
-      "Bash(curl -fs http://localhost:4040/api/v1/health)",
+      "Bash(curl -fs http://localhost:4040/api/v1/health)"
     ],
-    "additionalDirectories": [
-    ]
+    "deny": [
+      "Bash(git commit:*)",
+      "Bash(git push:*)"
+    ],
+    "additionalDirectories": []
   }
 }

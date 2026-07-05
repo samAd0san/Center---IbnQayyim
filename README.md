@@ -1,36 +1,57 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+Markaz Ka Ta'rauff 
+Introduction to our Campus 
 
-## Getting Started
+Markaz Imam Ibn E Qayyim Al Jawziyyah ek deeni dars gaah hai joh khaalis Quran wa sunnat aur manhaj e salaf ki taaleemaat ki Nashr o ishaat ke liye qayam kiya gaya tha July 2025
+Qiyaam Ka Maqsad 
 
-First, run the development server:
+Markaz ke qiyaam ka Maqsad ye hai ke yahan se quran wa sunnat aur manhaj e salaf ko aam kare, bacho se lekar jawan aur umar daraaz logo tak ilm e deen ko sahih tareeqe se pahunchana woh bhi maahir mua'llimeen aur mu'allimaat ki nigraani mein aur unke ilm se logo ko fayda pahunchana hamara khaas Maqsad hai.
+Shobe Jaat ( Departments & Courses) 
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Shoba e Nazirah aur Hifz e Quran 
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+[Talaba wa Talibaat ke liye subah wa shaam]
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Shoba e Mutawassitah aur Saanwiyah
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+[(Alimiyat) Talibaat ke liye Subah]
 
-## Learn More
+Shoba e Duroos 
 
-To learn more about Next.js, take a look at the following resources:
+Aqeedah, Fiqh, Arabic & Tafseer
+Mudeer ka Ta'rauf
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Shaykh Tayyab Hilal Sanabili 
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Hifz e Quran
+Jamiatul Qiraat , Mahad Usman Bin Affan  Li Tahfeezil Quran, 
+Aalimyat Wa Fazeelath
+Jamia Islamia Sanabil (2007-2015)
+Faraghaat ke baad se aap Mukhtalif masajid wa madaris mein apni qidmat anjaam dete rahe aur 2025 mein aapne markaz imam ibn e qayyim al jawziyyah ki buniyad rakhne ka sharf haasil kiya
+Markaz ki khusoosiyaat 
 
-## Deploy on Vercel
+* Khaalis Quran wa Sunnat ki Ta'leem Manhaj e Salaf Ki Roushni Mein
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+* Tajweed Ke Saath Nazirah Wa Hifz e Quran
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+* Mashoor Salafi Idare se faarigh aur Maahir asateza e karaam
+
+* Talibaat ke liye mu'allimaat ka khusoosi intekhaab
+Aane waale duroos Upcoming courses 
+
+* Hafta Waari Duroos   Aqeedah, Fiqh, Arabic aur Tafseer.
+Hamara intekhaab kyu kare? 
+Why choose us? 
+
+* Khaalis Quran Wa Sunnat Ki Ta'leem Manhaj e Salaf Ki Roushni Mein 
+
+* Islami Ta'leem Ke Saath Tarbiyat 
+
+* Talibaat ke liye khaas mua'llimaat ke intezaam
+
+* Hamare Yaha Ilm Haasil Karne Ke Liye Umr Ki Qaid  Nahi ( No age restrictions).
+Contact us : 
++ 91 9824879097
++ 91 6353013543
++ 91 6302517422
+Location: Opp. Hassan Dairy, Samatha Colony, Tolichowki, Hyderabad, Telangana 500008
+Theme : White, Black & Green

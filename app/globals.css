@@ -10,13 +10,31 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
-}
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  /* ── Brand palette ──────────────────────────────────────────────
+     Sampled from the logo: dark teal-green + metallic gold on white.
+     Usable as bg-primary, text-secondary, border-tertiary, etc.
+     Each has -dark / -light shades and a -foreground for text on top. */
+
+  /* Primary — dark green */
+  --color-primary: #0f5f56;
+  --color-primary-dark: #0a423c;
+  --color-primary-light: #17847a;
+  --color-primary-foreground: #ffffff;
+
+  /* Secondary — golden */
+  --color-secondary: #c39a3b;
+  --color-secondary-dark: #9c7a2c;
+  --color-secondary-light: #dcbc63;
+  --color-secondary-foreground: #0a423c;
+
+  /* Tertiary — white / grey */
+  --color-tertiary: #f4f5f4;
+  --color-tertiary-dark: #d9ddda;
+  --color-tertiary-foreground: #171717;
+
+  /* Fixed ink — dark text that never flips with color scheme */
+  --color-ink: #171717;
 }
 
 body {
